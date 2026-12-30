@@ -7,6 +7,19 @@
   It reads the screen, moves the mouse and keyboard, and asks you before anything permanent.
 </p>
 
+> [!NOTE]
+> This is a personal fork of [fursonek/wingmode](https://github.com/fursonek/wingmode), not the
+> original project. `main` is the original's 0.2.0, unchanged apart from this page. What this fork
+> adds is on two branches, with no installer yet, so you [build it](#build-it) yourself:
+>
+> - [`claude-subscription`](../../tree/claude-subscription): use your Claude plan through Claude
+>   Code, with no API key.
+> - [`hands-free`](../../tree/hands-free): the same, plus "Hey Wingmode" to start a task by voice,
+>   George (an English voice for the answers), and a pause when you touch the mouse or keyboard.
+>
+> The rest of this page is the original's. For the released app, go to
+> [its releases](https://github.com/fursonek/wingmode/releases/latest).
+
 <p align="center">
   <a href="#get-started">Get started</a> &nbsp;&nbsp;
   <a href="#it-asks-first">Safety</a> &nbsp;&nbsp;
@@ -27,7 +40,7 @@ account and no telemetry. It is a native program written in Rust, with no browse
 
 ## Get started
 
-1. Download the installer from [the latest release](../../releases/latest) and run it. It installs
+1. Download the installer from [the original's latest release](https://github.com/fursonek/wingmode/releases/latest) and run it. It installs
    for you alone and needs no administrator rights. There is also a zip that runs from any folder.
 2. Pick a model and paste a key, or choose **Local** and use
    [Ollama](https://ollama.com), LM Studio or
@@ -205,8 +218,9 @@ wingmode log show --last                 # what it did, and who approved what
 ## Build it
 
 ```powershell
-git clone <this repository>
+git clone https://github.com/NithishRamamourthy/wingmode
 cd wingmode
+git switch hands-free    # what this fork adds; leave this out for the original's 0.2.0
 cargo run --release -p wingmode-app
 ```
 
