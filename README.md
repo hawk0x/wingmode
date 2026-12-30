@@ -218,7 +218,7 @@ wingmode log show --last                 # what it did, and who approved what
 ## Build it
 
 ```powershell
-git clone https://github.com/NithishRamamourthy/wingmode
+git clone https://github.com/hawk0x/wingmode
 cd wingmode
 git switch hands-free    # what this fork adds; leave this out for the original's 0.2.0
 cargo run --release -p wingmode-app
