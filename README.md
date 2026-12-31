@@ -9,8 +9,9 @@
 
 > [!NOTE]
 > This is a personal fork of [fursonek/wingmode](https://github.com/fursonek/wingmode), not the
-> original project. `main` is the original's 0.2.0, unchanged apart from this page. What this fork
-> adds is on two branches, with no installer yet, so you [build it](#build-it) yourself:
+> original project. `main` is the original's 0.2.0, apart from this page, a fix for the voice
+> download and two library updates. What this fork adds is on two branches, with no installer yet,
+> so you [build it](#build-it) yourself:
 >
 > - [`claude-subscription`](../../tree/claude-subscription): use your Claude plan through Claude
 >   Code, with no API key.
