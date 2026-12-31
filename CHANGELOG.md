@@ -3,6 +3,11 @@
 Wingmode follows [semantic versioning](https://semver.org). Until 1.0 a minor version may change
 settings or the command line; the notes say when it does.
 
+## Unreleased
+
+**Voice**
+- Parakeet downloads again: its archive was replaced on the server.
+
 ## 0.2.0
 
 **Models**
